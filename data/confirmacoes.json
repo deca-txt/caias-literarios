@@ -1,0 +1,47 @@
+[
+ {
+  "id_autor": "CAIAS-AUT-02",
+  "id_cena": "AUT-02",
+  "base": "enviado"
+ },
+ {
+  "id_autor": "CAIAS-AUT-03",
+  "id_cena": "AUT-03",
+  "base": "enviado"
+ },
+ {
+  "id_autor": "CAIAS-AUT-07",
+  "id_cena": "AUT-07",
+  "base": "enviado"
+ },
+ {
+  "id_autor": "CAIAS-AUT-08",
+  "id_cena": "AUT-08",
+  "base": "enviado"
+ },
+ {
+  "id_autor": "CAIAS-AUT-09",
+  "id_cena": "AUT-09",
+  "base": "enviado"
+ },
+ {
+  "id_autor": "CAIAS-AUT-10",
+  "id_cena": "AUT-10",
+  "base": "enviado"
+ },
+ {
+  "id_autor": "CAIAS-AUT-11",
+  "id_cena": "AUT-11",
+  "base": "enviado"
+ },
+ {
+  "id_autor": "CAIAS-AUT-12",
+  "id_cena": "AUT-12",
+  "base": "enviado"
+ },
+ {
+  "id_autor": "CAIAS-AUT-15",
+  "id_cena": "AUT-15",
+  "base": "enviado"
+ }
+]
